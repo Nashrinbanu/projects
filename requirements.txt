@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic        # optional if you want migrations
+pydantic
+python-dotenv
+transformers
+torch
+apscheduler
+aiohttp
+aiosmtplib     # async SMTP (optional alternative: smtplib)
+twilio         # optional for SMS/WhatsApp
+mysql-connector-python
